@@ -1,0 +1,1 @@
+My intent for this project is to fix the issues listed in the issues section. Specifically added the ability to list a crop as a success or a failure, then to be able to search for crops in your area are popular/successful. Depending on time limitations I'd also like to add tracking the type of garden and delete multiple notifications at once.
